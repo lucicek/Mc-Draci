@@ -34,7 +34,7 @@ export const data = [
     nethop: 'HT2',
     smp: 'HT2',
     vanilla: 'HT1',
-    creeper: 'LT1'
+    creeper: 'LT5'
   },
 
   {
